@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dashboard de avance del proyecto de optimización SEO de la U.E. Bilingüe Educar. Corte al 24 de julio de 2026." />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Avance SEO · U.E. Bilingüe Educar</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===================== ENCABEZADO ===================== -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="header-brand">
+        <img class="brand-mark" src="mindsoft_logo.png" width="72" height="72"
+             alt="Logo de Mindsoft" decoding="async" />
+        <div class="brand-meta">
+          <p class="brand-eyebrow" id="hdr-autor"></p>
+          <h1 id="hdr-titulo"></h1>
+          <p class="brand-sub"><span id="hdr-colegio"></span></p>
+        </div>
+      </div>
+      <dl class="header-facts">
+        <div><dt>Período</dt><dd id="hdr-periodo"></dd></div>
+      </dl>
+    </div>
+
+    <!-- ===================== PESTAÑAS ===================== -->
+    <nav class="tabs wrap" aria-label="Secciones del reporte">
+      <button role="tab" id="tab-ejecutivo" class="tab" aria-selected="true"
+              aria-controls="panel-ejecutivo" data-target="ejecutivo">
+        Resumen ejecutivo
+      </button>
+      <button role="tab" id="tab-tecnico" class="tab" aria-selected="false"
+              aria-controls="panel-tecnico" data-target="tecnico">
+        Detalle técnico
+      </button>
+    </nav>
+  </header>
+
+  <main class="wrap" id="main">
+
+    <!-- ===================== PANEL 1: EJECUTIVO ===================== -->
+    <section id="panel-ejecutivo" role="tabpanel" aria-labelledby="tab-ejecutivo" tabindex="0">
+
+      <div class="honesty-banner" role="note">
+        <span class="honesty-icon" aria-hidden="true">✓</span>
+        <p><strong>El tiempo real de carga siempre estuvo en verde (~1,6–2,3 s).</strong>
+           El número bajo que marca el medidor de Google es un artefacto de un bug del sitio,
+           ya diagnosticado y con solución lista.</p>
+      </div>
+
+      <h2 class="visually-hidden">Indicadores clave</h2>
+      <div class="kpi-grid" id="kpi-grid"></div>
+
+      <section class="block">
+        <h2>Lo más importante que encontramos</h2>
+        <div class="finding-grid" id="hallazgos"></div>
+      </section>
+
+      <div class="two-col">
+        <section class="block">
+          <h2>Lo que ya está resuelto</h2>
+          <ul class="check-list" id="resueltos"></ul>
+        </section>
+
+        <section class="block">
+          <h2>Avance frente al calendario</h2>
+          <div class="table-scroll">
+            <table class="data-table" id="calendario-table">
+              <thead>
+                <tr><th>Etapa</th><th>Calendario</th><th>Estado</th><th>Observación</th></tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <section class="block cta-block" aria-labelledby="cta-title">
+        <div class="cta-head">
+          <h2 id="cta-title">Lo que necesitamos del colegio</h2>
+          <p class="cta-lead">Esto es lo que desbloquea el siguiente tramo del proyecto.</p>
+        </div>
+        <div class="cta-grid">
+          <div class="cta-col cta-rojo">
+            <h3><span class="dot dot-rojo" aria-hidden="true"></span> Bloqueantes</h3>
+            <ol class="cta-list" id="req-bloqueantes"></ol>
+          </div>
+          <div class="cta-col cta-ambar">
+            <h3><span class="dot dot-ambar" aria-hidden="true"></span> Para avanzar sin frenar</h3>
+            <ul class="cta-list" id="req-ambar"></ul>
+          </div>
+          <div class="cta-col cta-gris">
+            <h3><span class="dot dot-gris" aria-hidden="true"></span> Confirmaciones rápidas de contenido</h3>
+            <ul class="cta-list" id="req-confirmaciones"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Estado previo vs. actual</h2>
+        <div class="table-scroll">
+          <table class="data-table" id="antes-despues-table">
+            <thead>
+              <tr><th>Indicador</th><th>Al iniciar</th><th>Al 24-jul</th><th>Meta</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+    </section>
+
+    <!-- ===================== PANEL 2: TÉCNICO ===================== -->
+    <section id="panel-tecnico" role="tabpanel" aria-labelledby="tab-tecnico" tabindex="0" hidden>
+
+      <section class="block">
+        <h2>Medición PageSpeed / Lighthouse — 24 de julio de 2026</h2>
+        <div class="two-col two-col--top">
+          <div class="psi-card">
+            <p class="psi-context" id="psi-mobile-context"></p>
+            <div class="table-scroll">
+              <table class="data-table psi-table" id="psi-mobile-table">
+                <thead><tr><th>Métrica</th><th>Valor medido</th><th>Lectura real</th><th>Meta</th></tr></thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+          <div class="psi-card">
+            <p class="psi-context" id="psi-desktop-context"></p>
+            <div class="table-scroll">
+              <table class="data-table psi-table" id="psi-desktop-table">
+                <thead><tr><th>Métrica</th><th>Valor</th><th>Estado</th><th>Meta</th></tr></thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <p class="footnote" id="psi-nota"></p>
+      </section>
+
+      <section class="block">
+        <h2>Por qué el LCP de 20 s no es real</h2>
+        <p class="block-lead">Desglose de <code>lcp-breakdown</code> de Lighthouse — dato determinista, no depende de la máquina ni del caché.</p>
+        <div class="table-scroll">
+          <table class="data-table" id="lcp-table">
+            <thead>
+              <tr><th>Corrida</th><th>TTFB</th><th>Load delay</th><th>Load duration</th><th>Render delay</th><th>Total real</th><th>LCP reportado</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="block-note" id="lcp-texto"></p>
+      </section>
+
+      <div class="two-col">
+        <section class="block">
+          <h2>Distribución bimodal del puntaje móvil</h2>
+          <div class="table-scroll">
+            <table class="data-table" id="bimodal-table">
+              <thead>
+                <tr><th>Estado</th><th>Qué se sirve</th><th>Perf móvil</th><th>Peso</th><th>Frecuencia</th></tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <p class="footnote" id="bimodal-nota"></p>
+        </section>
+
+        <section class="block">
+          <h2>Peso de terceros</h2>
+          <p class="block-lead">Causa del techo del puntaje móvil.</p>
+          <p class="prose" id="terceros"></p>
+        </section>
+      </div>
+
+      <section class="block">
+        <h2>Causa raíz del hero <span class="pill pill-closed">Diagnóstico cerrado</span></h2>
+        <ul class="reason-list" id="causa-puntos"></ul>
+        <h3 class="sub-h">Opciones de salida técnica</h3>
+        <div class="table-scroll">
+          <table class="data-table" id="opciones-table">
+            <thead>
+              <tr><th>Opción</th><th>Qué</th><th>Costo</th><th>Qué arregla</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Línea base on-page</h2>
+        <p class="block-lead" id="onpage-metodologia"></p>
+        <div class="table-scroll">
+          <table class="data-table onpage-table" id="onpage-table">
+            <thead>
+              <tr><th>URL</th><th>Título</th><th>Car.</th><th>Meta</th><th>Canónica</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="block-note" id="onpage-resumen"></p>
+      </section>
+
+      <div class="two-col">
+        <section class="block">
+          <h2>Cambios aplicados en producción</h2>
+          <div class="table-scroll">
+            <table class="data-table" id="cambios-table">
+              <thead><tr><th>Fecha</th><th>Página / elemento</th><th>Qué se aplicó</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="block">
+          <h2>Cambios pendientes de medición</h2>
+          <p class="block-lead">Esperan acceso a Search Console.</p>
+          <div class="table-scroll">
+            <table class="data-table" id="pendientes-table">
+              <thead><tr><th>Cambio</th><th>Métrica que debe moverse</th><th>Dónde</th><th>Plazo</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <section class="block">
+        <h2>Entorno técnico confirmado</h2>
+        <div class="table-scroll">
+          <table class="data-table" id="entorno-table">
+            <thead><tr><th>Elemento</th><th>Valor</th><th>Nota</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Hipótesis abiertas</h2>
+        <p class="block-lead">Regla del proyecto: no se afirma causalidad sin atribución.</p>
+        <ol class="hyp-list" id="hipotesis"></ol>
+      </section>
+
+    </section>
+
+    <!-- ===================== LEYENDA SEMÁFORO ===================== -->
+    <aside class="legend" aria-label="Leyenda de estados">
+      <span class="legend-title">Leyenda</span>
+      <span class="legend-item"><span class="dot dot-verde"></span> En verde / correcto</span>
+      <span class="legend-item"><span class="dot dot-ambar"></span> Atención / parcial</span>
+      <span class="legend-item"><span class="dot dot-rojo"></span> Crítico / bloqueante</span>
+      <span class="legend-item"><span class="dot dot-gris"></span> No iniciado</span>
+    </aside>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p id="footer-text"></p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
